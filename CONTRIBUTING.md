@@ -5,7 +5,7 @@ Thank you for your interest in contributing to the **AWS Database Activity Strea
 ---
 
 ## 1. Prerequisites
-- **Go**: 1.26+
+- **Go**: 1.27+
 - **Make**: Standard GNU Make
 - **Docker**: For local container image builds
 - **golangci-lint**: For local static analysis (`make lint`)

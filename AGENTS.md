@@ -46,7 +46,7 @@ This repository is licensed under the **Business Source License 1.1 (BSL 1.1)**,
 5. **SQS Partial Batch Failure**: Always return individual failing message IDs in `ReportBatchItemFailures` so that successful messages in the batch are committed and only failed messages are retried.
 
 ### 3.2 Docker & Containerization Standards
-1. **Multi-Stage Builds**: Multi-stage `Dockerfile` and `Dockerfile.lambda` using minimal base images (`golang:1.26-alpine` builder and `alpine:latest` or `public.ecr.aws/lambda/provided:al2023` runtime).
+1. **Multi-Stage Builds**: Multi-stage `Dockerfile` and `Dockerfile.lambda` using minimal base images (`golang:1.27-alpine` builder and `alpine:latest` or `public.ecr.aws/lambda/provided:al2023` runtime).
 2. **Build Context Optimization (`.dockerignore`)**: A root `.dockerignore` file **MUST** be maintained to exclude `.git/`, `.github/`, documentation, test suites, local binaries (`bin/`), and editor artifacts from the build context (per org guidelines §4.8.6).
 
 ### 3.3 Conventional Commits & Versioning
